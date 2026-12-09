@@ -5,7 +5,7 @@ use clap::Parser;
 
 #[derive(Parser)]
 struct Args {
-    /// Brainf*k file to runrun
+    /// Brainf*k file to run
     file: PathBuf,
 }
 
