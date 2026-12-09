@@ -42,8 +42,8 @@ impl BrainCrust {
                 // Easy
                 '>' => self.data_ptr = self.data_ptr.wrapping_add(1),
                 '<' => self.data_ptr = self.data_ptr.wrapping_sub(1),
-                '+' => self.data[self.data_ptr] += 1,
-                '-' => self.data[self.data_ptr] -= 1,
+                '+' => self.data[self.data_ptr] = self.data[self.data_ptr].wrapping_add(1),
+                '-' => self.data[self.data_ptr] = self.data[self.data_ptr].wrapping_sub(1),
                 '.' => print!("{}", self.data[self.data_ptr] as char),
 
                 // Harder
