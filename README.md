@@ -1,5 +1,7 @@
 # BrainCrust
-A simple brainf\*k interpreter written in rust
+A simple brainf\*k interpreter written in rust.
+- User input is taken as the raw ascii value of the character inputted so: a => 97.
+- Output is printed as the ascii character that is represented by the raw value in the data slot.
 
 # Installing 
 
